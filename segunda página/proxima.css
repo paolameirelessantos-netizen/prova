@@ -1,0 +1,102 @@
+body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUmg-wJ7Jj6YUd6OkDLd2Vvz-wAKZSOCeS05AKuJBLvQ&s=10");
+    background-size: 25%;
+
+    padding: 8px;
+    text-align: center;
+}
+
+.cartao{
+    width: 70%;
+    min-height: 700px;
+    background-color: rgba(253, 181, 235, 0.753);
+    margin: auto;
+    padding: 40px;
+    border-radius: 50px;
+    border-style: inset;
+    border-color: rgb(159, 0, 0);
+}
+
+.h1{
+    font-size: 60px;
+    margin-bottom: 5px;
+    color: rgb(228, 212, 183);
+}
+
+.principa{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    text-align: left;
+}
+
+.principal img{
+    width: 60%;
+    height: 700px;
+    ;
+    border-radius: 15px;
+}
+
+.introducao a{
+    font-size: 30px;
+    color: rgb(57, 2, 32);
+    text-decoration: none;
+
+}
+
+.introducao p{
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.informacoes{
+    display: flex;
+    gap: 25px;
+    margin-top: 1%;
+    text-align: left;
+}
+
+.bloco{
+    width: 50%;
+    background-color: rgb(228, 219, 144);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.bloco h2{
+    font-size: 22px;
+    color: rgb(164, 3, 73);
+}
+
+.bloco p{
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.p{
+    color: aliceblue;
+}
+
+    footer {
+    
+        color: white;
+    }
+
+
+
+a p{
+   background-color: rgb(119, 73, 21);  
+   width: 20%;
+   padding: 15px 0;
+   text-align: center;
+   font-weight: bold;
+   text-decoration: none;
+   border-radius: 15px;
+   cursor: pointer;
+   margin: 15px auto;
+
+}
+
+a p{
+    text-decoration: none;
+}
