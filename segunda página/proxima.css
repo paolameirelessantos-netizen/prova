@@ -100,3 +100,19 @@ a p{
 a p{
     text-decoration: none;
 }
+
+button { 
+    padding: 12px 25px; 
+    background-color: rgb(59, 23, 45); 
+    color: bisque; 
+    border-radius: 25px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    cursor: pointer; 
+}
+
+
+footer {
+    color: rgb(48, 1, 44);
+    font-weight: bold;
+}

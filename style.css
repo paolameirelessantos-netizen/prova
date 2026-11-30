@@ -100,3 +100,9 @@ a p{
 a p{
     text-decoration: none;
 }
+
+
+footer {
+    color: rgb(48, 1, 44);
+    font-weight: bold;
+}
